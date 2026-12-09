@@ -6,4 +6,6 @@ Sirena dub gratuita para Mac y Windows (VST3, AU, CLAP y app independiente).
 
 Descargas en [Releases](../../releases/latest) · Web: https://devecerdixital.com/groovedisiren
 
-Contacto: contacto@devecerdixital.com · Instagram: @animagroovement · @devecerdixital
+Soporte: groovedisiren@devecerdixital.com
+Contacto: contacto@devecerdixital.com 
+Instagram: @animagroovement · @devecerdixital
